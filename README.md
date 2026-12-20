@@ -88,10 +88,12 @@ var JZZ = require('jzz');
 //...
 ```
 
-##### TypeScript / ES6
+##### ES modules and TypeScript
 
-```ts
-import { JZZ } from 'jzz';
+In Node.js, use a default import because `jzz` is published as a CommonJS module.
+
+```js
+import JZZ from 'jzz';
 //...
 ```
 
